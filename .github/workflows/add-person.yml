@@ -47,6 +47,9 @@ jobs:
           python3 scripts/add_person.py "$RUNNER_TEMP/payload.json"
           python3 scripts/check_image_links.py
 
+      # During a mass approval, GitHub sometimes rejects one of the many
+      # concurrent pushes with a bare "(failed)" and no reason. Without a
+      # retry, that application never reaches the queue and is lost.
       - name: Add the application to the queue
         run: |
           git config user.name "github-actions[bot]"
@@ -54,7 +57,13 @@ jobs:
           blob=$(git hash-object -w "$RUNNER_TEMP/payload.json")
           tree=$(printf '100644 blob %s\tpayload.json\n' "$blob" | git mktree)
           commit=$(git commit-tree "$tree" -m "Queued application")
-          git push --force origin "${commit}:refs/heads/${QUEUE_BRANCH}"
+          for attempt in 1 2 3 4 5; do
+            git push --force origin "${commit}:refs/heads/${QUEUE_BRANCH}" && exit 0
+            echo "::warning::Push attempt $attempt failed; retrying."
+            sleep $((attempt * 5 + RANDOM % 5))
+          done
+          echo "::error::Could not queue the application after 5 attempts. Resend the row from the Sheet."
+          exit 1
 
   process:
     needs: queue
