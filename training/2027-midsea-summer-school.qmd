@@ -1,26 +1,110 @@
 ---
 title: "MIDSEA Summer School x IWOMB: HULMA Summit 2027"
-date: 2026-10-07
+date: 2026-12-07
 event-dates: "6 - 11 June 2027"
 location: "Discovery Samal, Davao del Norte, Philippines"
-image: ../images/news/2027-summer-school.jpg
-description: "**Expression of Interest now open!** A week of packed full learning and a 2-day symposium with abstract submission!"
+image: ../images/news/2027-summer-school-banner.jpg
+description: "**Registration and scholarship application now open!** A week of packed full learning and a 2-day symposium to spark collaborations!"
 ---
 
 
-![](../images/news/2027-summer-school.jpg)
+![](../images/news/2027-summer-school-banner.jpg)
 
-After 3 amazing editions of our beloved **MIDSEA Summer School**, 2027 brings something special: we're joining forces with the **International Workshop on Mathematical Biology (IWOMB)** to bring our two communities together for a special edition → the **2027 HULMA Summit!**
 
-And we're not stopping there. Beyond the packed learning during school/workshop days, we're upgrading our vibrant research poster sessions into a 2-day symposium with abstract submission! Get ready for an exciting week of science, collaboration, and Southeast Asian chaotic fun .
 
-Whether you're a student, researcher, or professional in mathematical biology or data science, filling out our Expression of Interest Survey will help us tailor this premier 3-in-1 event—summer school, workshop, and symposium—around you.   
+## Event Agenda
+
+The **2027 HULMA Summit** brings together the **MIDSEA Summer School** and the **International Workshop on Mathematical Biology (IWOMB)**, followed by a two-day research symposium. Five days of learning, scientific exchange, and new collaborations!
+
 
 - 🗓 Date: June 6–11, 2027
-- 📍 Venue: Discovery Samal, Davao del Norte, Philippines
+- 📍 Venue: [Discovery Samal, Davao del Norte, Philippines](https://lnkd.in/gKBYVVuc)
 - 💡 Theme: Modeling Across Scales, from Biological Dynamics to Public Health Decisions
-- 📲 Scan the QR code in the graphic or click the link below to let us know you're interested: [https://tinyurl.com/InterestHULMA](https://tinyurl.com/InterestHULMA)
 
-Check out this teaser of the stunning venue:
-[https://lnkd.in/gKBYVVuc](https://lnkd.in/gKBYVVuc)
+
+
+| Date | Programme |
+|---|---|
+| **June 6 (Sun)** | Participants arrive |
+| **June 7–9 (Mon–Wed)** | Summer School and workshops |
+| **June 10–11 (Thu–Fri)** | Research Symposium |
+| **June 11 evening – June 12 (Sat)** | Participants depart |
+
+## Summer School Tracks
+
+Three days of intensive, hands-on learning across four tracks. Whether you're taking your first steps in infectious disease modelling or looking to deepen your expertise, there's something for you.
+
+::: {.panel-tabset}
+
+### Modelling 101
+
+**Overview**
+
+An introduction to infectious disease modelling concepts and basic mathematical frameworks.
+
+**Prerequisites**
+
+- Basic R programming
+- Understanding of ordinary differential equations (ODEs)
+
+**Course Content**
+
+This track introduces mathematical modelling to those who are new to the field or have limited experience. We will cover formulating modelling questions, building and parameterising models, running models in R, modelling interventions, and communicating model results.
+
+Beyond the technical aspects, we will emphasise how these models can be used to address real-world public health questions.
+
+### Individual-based Modelling
+
+**Overview**
+
+Hands-on experience with stochastic simulation techniques and numerical methods.
+
+**Prerequisites**
+
+- Basic R programming
+- Understanding of ordinary differential equations (ODEs)
+- Familiarity with compartmental models, such as SIR models
+
+**Course Content**
+
+This track focuses on stochastic simulation models and how randomness influences outbreak dynamics.
+
+We will introduce fundamental concepts in stochastic processes, including Poisson processes, and approaches to implementing them through computer simulation. We will then explore stochastic compartmental models, as well as static and dynamic network models.
+
+Participants should have some prior coding experience and familiarity with compartmental modelling.
+
+### Inference
+
+**Overview**
+
+Statistical approaches to parameter estimation, model fitting, and calibration.
+
+**Prerequisites**
+
+- Some experience fitting models to data, even informally
+- Basic understanding of the concept of likelihood
+
+**Course Content**
+
+Once you have a model and data, how do you adjust the parameters so that the model best represents your observations?
+
+This track explores model fitting and parameter estimation, covering maximum likelihood estimation, Bayesian inference, Markov chain Monte Carlo (MCMC), model assessment, and model selection.
+
+Rather than focusing solely on specific techniques, we will emphasise the underlying theory, rationale, and principles. The goal is to understand what you are doing, including the limitations and pitfalls, rather than blindly applying existing tools.
+
+### Climate-sensitive Infectious Disease (CSID) Modelling
+
+**Overview**
+
+Details coming soon!
+
+**Prerequisites**
+
+To be announced.
+
+**Course Content**
+
+To be announced.
+
+:::
 
