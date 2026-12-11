@@ -90,15 +90,18 @@ Emphasis will be placed on the theoretical backgrounds, rationales and principle
 
 **Overview**
 
-Details coming soon!
+Hands-on experience using historical and projected climate data to understand and project the transmission of climate-sensitive diseases, using dengue as a case study.
 
 **Prerequisites**
 
-To be announced.
+- Basic R programming skills, including data manipulation and plotting
+- Familiarity with regression models
+- No prior climate science knowledge required
+
 
 **Course Content**
 
-To be announced.
+This track focuses on how climate data can be used in infectious disease modelling, from formulating the research question through to communicating future projections. We will begin with a primer on climate science, covering weather versus climate, reanalysis data and climate model projections under different emissions scenarios. Participants will then work through a complete analysis in R: sourcing and processing dengue case and climate data, fitting models that link temperature and rainfall to dengue incidence, and projecting these forward under future climate scenarios. We will finish with group project planning, discussing when climate data is (and isn't) needed and how to report projections responsibly when climate is only one driver of transmission.
 
 :::
 
